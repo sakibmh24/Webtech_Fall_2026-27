@@ -1,0 +1,49 @@
+
+.card {
+    width: 300px;
+    margin: 40px auto;
+
+    border: 2px solid #6c5ce7;
+    border-left: 10px solid #6c5ce7;
+
+    padding: 20px;
+
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+.profile {
+    width: 120px;
+    height: 120px;
+
+    border-radius: 50%;
+    object-fit: cover;
+
+    border: 2px solid #6c5ce7;
+}
+
+h1 {
+    font-size: 28px;
+    margin-bottom: 10px;
+}
+
+h3 {
+    color: #666;
+    font-weight: normal;
+}
+
+p {
+    font-size: 18px;
+}
+
+button {
+    padding: 12px 30px;
+
+    background-color: #6c5ce7;
+    color: white;
+
+    border: none;
+    font-size: 16px;
+    cursor: pointer;
+}
