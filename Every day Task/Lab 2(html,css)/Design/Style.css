@@ -50,11 +50,3 @@ legend{
     border-radius: 10px;
 }
 
-table{
-    width: 100%;
-    border-collapse: collapse;
-}
-td{
-    padding: 8px 6px;
-    vertical-align: top;
-}

@@ -1,77 +1,86 @@
- <!DOCTYPE html>
+
+<!DOCTYPE html>
 <html lang="en-US">
-    <head>
-         <meta charset="UTF-8">
-        <title>My Profile</title>
-    </head>
-    <body>
-        <img src="Profile.jpg"height="300px">
-        <h1>Profile</h1>
+<head>
+    <meta charset="UTF-8">
+    <title>My Profile</title>
+</head>
+
+<body>
+
+    <img src="Profile.jpg" height="200px">
+
+    <h1>Profile</h1>
+
+    <form>
+
         <fieldset>
-                 <legend>Personal Information</legend>
-               <table>
-                  <tr>
+            <legend>Personal Information</legend>
+
+            <table>
+                <tr>
                     <td>
-                         <label for="Name">Name:</label>
+                        <label for="Name">Name:</label>
                     </td>
                     <td>
-                        <input type="text" name="Name" id="Name" for="Name" placeholder="Enter Your Name" required>
+                        <input type="text" name="Name" id="Name"
+                        placeholder="Enter Your Name" required>
                     </td>
-                 </tr>
+                </tr>
 
                 <tr>
-                    <td>  
-                         <label for="CGPA">CGPA:</label> 
-                    </td>
-                    <td> 
-                        <input type="number" name="CGPA" id="CGPA" for="CGPA" placeholder="Enter Your CGPA"> 
-                    </td>
-                    
-                </tr>
-                
-                <tr> 
                     <td>
-                          <label for="DOB">DOB:</label>
+                        <label for="CGPA">CGPA:</label>
                     </td>
-                    <td> 
-                        <input type ="date" name ="DOB" id="DOB" for="DOB"> 
+                    <td>
+                        <input type="number" name="CGPA" id="CGPA"
+                        placeholder="Enter Your CGPA">
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>
+                        <label for="DOB">DOB:</label>
+                    </td>
+                    <td>
+                        <input type="date" name="DOB" id="DOB">
                     </td>
                 </tr>
             </table>
         </fieldset>
-<br>
 
-<fieldset>
-   
-      <legend>User Info</legend>
-    <table>
-        <tr>
-            <td> 
-                <label for="username">User Name:</label>
-            </td>
-            <td> 
-                <input type="text" id="username" for="username">
-            </td>
-        </tr>
-        <tr>
-            <td>
-                <label for="Password">Password:</label>
-            </td>
-            <td>
-                <input type="password" id="password" for="password">
-            </td>
+        <br>
 
-        </tr>
-    </table>
-</fieldset>
-<br>
+        <fieldset>
+            <legend>User Info</legend>
 
-<input type="submit" id="submit" for="submit" value="Signup">
-<input type="reset" id="reset" for="reset">
-        </form>
+            <table>
+                <tr>
+                    <td>
+                        <label for="username">User Name:</label>
+                    </td>
+                    <td>
+                        <input type="text" id="username" name="username">
+                    </td>
+                </tr>
 
-        </form>
+                <tr>
+                    <td>
+                        <label for="password">Password:</label>
+                    </td>
+                    <td>
+                        <input type="password" id="password" name="password">
+                    </td>
+                </tr>
+            </table>
+        </fieldset>
 
-    </body>
+        <br>
+
+        <input type="submit" id="submit" value="Signup">
+        <input type="reset" id="reset">
+
+    </form>
+
+</body>
 </html>
-
