@@ -28,7 +28,7 @@ function validateName() {
         return false;
     }
     else {
-        Error.innerHTML = "";
+        Error.innerHTML = "" +name;
         return true;
     }
 }
